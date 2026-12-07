@@ -1,0 +1,37 @@
+runtime:
+  device: auto
+  mixed_precision: false
+  deterministic: true
+  verbose_tensorflow: false
+
+training:
+  epochs: 2
+  batch_size: 128
+  learning_rate: 0.001
+  validation_split: 0.1
+  input_size: 64
+  seed: 42
+  cache: true
+  save_model: false
+  max_train_samples: 12000
+  max_test_samples: 2000
+
+paths:
+  data_root: DATA
+  hwdb1_root: DATA/HWDB1
+  results_dir: artifacts/quick_results
+  tensorboard_dir: artifacts/quick_tensorboard
+  models_dir: artifacts/models
+  reports_dir: reports/quick
+
+models:
+  - mlp
+  - lenet5
+  - alexnet
+  - googlenet
+  - resnet18
+
+datasets:
+  - mnist
+  - fashion_mnist
+

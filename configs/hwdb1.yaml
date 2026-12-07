@@ -1,0 +1,38 @@
+runtime:
+  device: auto
+  mixed_precision: false
+  deterministic: true
+  verbose_tensorflow: false
+
+training:
+  epochs: 10
+  batch_size: 64
+  learning_rate: 0.001
+  learning_rate_overrides:
+    alexnet: 0.0001
+  validation_split: 0.1
+  input_size: 64
+  seed: 42
+  cache: true
+  save_model: false
+  max_train_samples: 0
+  max_test_samples: 0
+
+paths:
+  data_root: DATA
+  hwdb1_root: DATA/HWDB1
+  results_dir: artifacts/results
+  tensorboard_dir: artifacts/tensorboard
+  models_dir: artifacts/models
+  reports_dir: reports
+
+models:
+  - mlp
+  - lenet5
+  - alexnet
+  - googlenet
+  - resnet18
+
+datasets:
+  - hwdb1
+

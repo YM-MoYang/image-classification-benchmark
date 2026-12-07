@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-learning-model-benchmark"
+version = "1.0.0"
+description = "Reproducible CNN benchmark for handwritten and fashion image classification"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "tensorflow==2.10.0",
+    "numpy==1.26.4",
+    "matplotlib==3.10.8",
+    "pandas==2.3.3",
+    "Pillow==12.2.0",
+    "PyYAML==6.0.4",
+]
+
+[tool.setuptools]
+packages = ["dlbenchmark"]
+
